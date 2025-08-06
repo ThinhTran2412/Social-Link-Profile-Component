@@ -1,0 +1,110 @@
+body{
+  background: #141414;
+  min-height: 100vh;
+  font-family: 'Inter', Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.container {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-card {
+  background: #1f1f1f;
+  border-radius: 16px;
+  padding: 2.5rem 2rem 2rem 2rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+  max-width: 350px;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 3px solid #ffffff;
+}
+
+.name{
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.location {
+  color: #c4f82a;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 1.2rem 0;
+}
+
+.bio {
+  color: #d3d3d3;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.links li {
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  background: #333;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.9rem 0;
+  border-radius: 8px;
+  text-align: center;
+  transition: background 0.2s, color 0.2s;
+  font-size: 1rem;
+}
+
+.btn:hover,
+.btn:focus {
+  background: #c4f82a;
+  color: #1f1f1f;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: #888;
+  margin-top: 2rem;
+}
+
+.attribution a {
+  color: hsl(75,94%,57%);
+}
+
+
+@media (max-width: 400px){
+  .profile-card {
+    min-width: 90vw;
+    padding: 2rem 0.5rem 1.5rem;
+  }
+}
